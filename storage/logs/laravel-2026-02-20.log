@@ -1,0 +1,1 @@
+[2026-02-20 16:57:50] local.EMERGENCY: File:/home/u907354579/domains/samarawickrama.lbmspark.com/public_html/app/Http/Controllers/OpeningStockController.phpLine:172Message:foreach() argument must be of type array|object, null given  

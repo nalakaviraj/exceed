@@ -1,0 +1,2 @@
+[2026-03-25 10:21:58] local.EMERGENCY: ERROR: NOT ALLOWED: Mismatch between sold and purchase quantity. Product: test product 2 SKU: 0066 Quantity: 1 Business: SB&R Location: Main Business  
+[2026-03-25 10:21:58] local.EMERGENCY: File:/home/u907354579/domains/exceed.lbmspark.com/public_html/app/Utils/TransactionUtil.phpLine:3441Message:ERROR: NOT ALLOWED: Mismatch between sold and purchase quantity. Product: test product 2 SKU: 0066 Quantity: 1  
